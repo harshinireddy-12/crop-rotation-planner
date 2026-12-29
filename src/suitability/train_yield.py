@@ -127,11 +127,15 @@ def train_yield_models(
     model.fit(train_features, train_target)
     lgbm_pred = model.predict(test_features)
 
+    comparable_mask = np.asarray(baseline_valid)
     baseline_metrics = _metrics(
-        test_target.iloc[np.asarray(baseline_valid)],
-        np.asarray(baseline_pred)[np.asarray(baseline_valid)].astype(float),
+        test_target.iloc[comparable_mask],
+        np.asarray(baseline_pred)[comparable_mask].astype(float),
     )
-    lgbm_metrics = _metrics(test_target, lgbm_pred)
+    lgbm_metrics = _metrics(
+        test_target.iloc[comparable_mask],
+        np.asarray(lgbm_pred)[comparable_mask],
+    )
 
     models_dir.mkdir(parents=True, exist_ok=True)
     joblib.dump(model, models_dir / "yield_lgbm.joblib")
@@ -163,6 +167,7 @@ def train_yield_models(
             "usable_target": len(usable),
             "train": len(train_df),
             "test": len(test_df),
+            "baseline_comparable_test": int(comparable_mask.sum()),
         },
         "missingness": {
             "target_rows_dropped": target_missing_count,
