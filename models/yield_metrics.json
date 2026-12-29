@@ -1,0 +1,54 @@
+{
+  "split": {
+    "method": "strict_temporal",
+    "train_years": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "test_years": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "train_start": "2013-2014",
+    "train_end": "2021-2022",
+    "test_start": "2022-2023",
+    "test_end": "2024-2025"
+  },
+  "row_counts": {
+    "raw": 1106,
+    "usable_target": 1106,
+    "train": 824,
+    "test": 282
+  },
+  "missingness": {
+    "target_rows_dropped": 0,
+    "target_missing": 0,
+    "baseline_test_rows_without_training_group": 5,
+    "required_feature_missing": {
+      "district": 0,
+      "crop": 0,
+      "season": 0,
+      "year": 0,
+      "area_ha": 0,
+      "source_districts": 0
+    }
+  },
+  "baseline": {
+    "mae": 1.451953145242665,
+    "rmse": 2.269610288148403,
+    "r2": 0.8901218469428195
+  },
+  "lightgbm": {
+    "mae": 1.258963350650169,
+    "rmse": 1.7699009962450996,
+    "r2": 0.9328508846367458
+  }
+}

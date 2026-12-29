@@ -1,0 +1,27 @@
+{
+  "step": 4,
+  "branch": "feat/step4-suitability",
+  "districts_5": [
+    "Karimnagar",
+    "Mahabubnagar",
+    "Nalgonda",
+    "Nizamabad",
+    "Warangal"
+  ],
+  "crops_in_rules": [
+    "Black Gram",
+    "Chickpea",
+    "Chilli",
+    "Cotton",
+    "Green Gram",
+    "Groundnut",
+    "Jowar",
+    "Maize",
+    "Paddy",
+    "Red Gram",
+    "Sesame",
+    "Soybean",
+    "Turmeric"
+  ],
+  "temporal_rule": "train on earlier years only; evaluate on later years"
+}

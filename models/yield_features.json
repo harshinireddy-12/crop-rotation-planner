@@ -1,0 +1,18 @@
+{
+  "feature_columns": [
+    "district",
+    "crop",
+    "season",
+    "year_index",
+    "area_ha",
+    "source_districts"
+  ],
+  "categorical_columns": [
+    "district",
+    "crop",
+    "season"
+  ],
+  "target_column": "yield_qtl_per_acre",
+  "split_column": "year",
+  "split_year_column": "_year_start"
+}
