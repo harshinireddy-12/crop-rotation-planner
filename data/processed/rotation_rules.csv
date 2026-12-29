@@ -1,0 +1,14 @@
+﻿crop,family,seasons,duration_days,n_effect,water_need,max_consecutive
+Paddy,Poaceae,Kharif|Rabi,125,depleting,high,1
+Maize,Poaceae,Kharif|Rabi,105,depleting,medium,2
+Cotton,Malvaceae,Kharif,165,depleting,medium,1
+Red Gram,Fabaceae,Kharif,160,fixing,low,2
+Green Gram,Fabaceae,Kharif|Summer,70,fixing,low,2
+Black Gram,Fabaceae,Kharif|Rabi,80,fixing,low,2
+Groundnut,Fabaceae,Kharif|Rabi,115,fixing,medium,2
+Soybean,Fabaceae,Kharif,100,fixing,medium,2
+Chickpea,Fabaceae,Rabi,105,fixing,low,2
+Sesame,Pedaliaceae,Kharif|Rabi,90,neutral,low,2
+Jowar,Poaceae,Kharif|Rabi,110,depleting,low,2
+Chilli,Solanaceae,Kharif|Rabi,180,depleting,medium,1
+Turmeric,Zingiberaceae,Kharif,255,depleting,high,1
