@@ -75,22 +75,29 @@ def _naive(train: pd.Series, h: int) -> float:
     return float(train.dropna().iloc[-1])
 
 
-def _seasonal(train: pd.Series, h: int) -> float:
-    values = train.dropna()
-    return float(values.iloc[-12]) if len(values) >= 12 else float(values.iloc[-1])
+def _seasonal(train: pd.Series, h: int, target: pd.Timestamp) -> float:
+    values = train.dropna().asfreq("MS")
+    origin = target - pd.DateOffset(months=h)
+    candidate = target - pd.DateOffset(months=12)
+    while candidate > origin:
+        candidate -= pd.DateOffset(months=12)
+    if candidate not in values.index or pd.isna(values.loc[candidate]):
+        raise ValueError(f"Missing seasonal month: {candidate.strftime('%Y-%m-01')}")
+    return float(values.loc[candidate])
 
 
-def _sarima(train: pd.Series, h: int) -> float:
+def _sarima(train: pd.Series, h: int, target: pd.Timestamp) -> float:
     values = train.dropna().asfreq("MS")
     order = (1, 1, 1)
     seasonal = (1, 1, 0, 12) if len(values) >= 36 else (0, 0, 0, 0)
     model = SARIMAX(values, order=order, seasonal_order=seasonal,
                     enforce_stationarity=False, enforce_invertibility=False)
     fit = model.fit(disp=False, maxiter=80)
-    return float(fit.forecast(h).iloc[-1])
+    steps = (target.year - values.index[-1].year) * 12 + target.month - values.index[-1].month
+    return float(fit.forecast(steps).iloc[-1])
 
 
-def _prophet(train: pd.Series, h: int) -> float:
+def _prophet(train: pd.Series, h: int, target: pd.Timestamp) -> float:
     from prophet import Prophet
     if not _prophet_runtime_available():
         raise RuntimeError("Prophet runtime blocked by Windows Application Control")
@@ -100,7 +107,9 @@ def _prophet(train: pd.Series, h: int) -> float:
     model = Prophet(yearly_seasonality=True, weekly_seasonality=False,
                     daily_seasonality=False)
     model.fit(values)
-    future = model.make_future_dataframe(periods=h, freq="MS")
+    last = values["ds"].max()
+    steps = (target.year - last.year) * 12 + target.month - last.month
+    future = model.make_future_dataframe(periods=steps, freq="MS")
     return float(model.predict(future)["yhat"].iloc[-1])
 
 
@@ -140,7 +149,7 @@ def _tree(train: pd.Series, h: int, target: pd.Timestamp, kind: str) -> float:
         rows.append(_tree_features(values.iloc[:idx], t, h))
         y.append(float(values.iloc[idx]))
     if len(rows) < 12:
-        return _seasonal(train, h)
+        return _seasonal(train, h, target)
     if kind == "XGBoost":
         from xgboost import XGBRegressor
         model = XGBRegressor(n_estimators=150, max_depth=3, learning_rate=.05,
@@ -157,11 +166,11 @@ def _predict(name: str, train: pd.Series, h: int, target: pd.Timestamp) -> float
     if name == "Naive":
         return _naive(train, h)
     if name == "Seasonal Naive":
-        return _seasonal(train, h)
+        return _seasonal(train, h, target)
     if name == "SARIMA":
-        return _sarima(train, h)
+        return _sarima(train, h, target)
     if name == "Prophet":
-        return _prophet(train, h)
+        return _prophet(train, h, target)
     return _tree(train, h, target, name)
 
 
@@ -219,6 +228,16 @@ def _holdout_pairs(series: pd.Series, h: int, model: str) -> tuple[list[float], 
 def _holdout_mape(series: pd.Series, h: int, model: str) -> float:
     actual, predicted = _holdout_pairs(series, h, model)
     return _metrics(actual, predicted)["mape"] if actual else np.nan
+
+
+def _forecast_target(series: pd.Series, h: int) -> pd.Timestamp:
+    last_observed = series.dropna().index[-1]
+    return last_observed + pd.DateOffset(months=h)
+
+
+def _series_is_stale(series: pd.Series) -> bool:
+    last_observed = series.dropna().index[-1]
+    return last_observed < DATA_END - pd.DateOffset(months=6)
 
 
 def _relative_residuals(actual: list[float], residuals: list[float]) -> list[float]:
@@ -339,8 +358,16 @@ def build_outputs() -> None:
     selections = []
     for (district, crop), group in prices.groupby(["district", "crop"]):
         series = group.set_index("month_start")["modal_price"].sort_index().asfreq("MS")
+        last_observed = series.dropna().index[-1]
+        stale = _series_is_stale(series)
         for h in HORIZONS:
-            model, metrics, residuals, actual, records = _select_with_records(series, h)
+            target = _forecast_target(series, h)
+            if stale:
+                model, metrics, residuals, actual, records = (
+                    "No forecast", {"mae": np.nan, "rmse": np.nan, "mape": np.nan},
+                    [], [], {})
+            else:
+                model, metrics, residuals, actual, records = _select_with_records(series, h)
             fallback = model in ("Naive", "Seasonal Naive")
             holdout_actual, holdout_pred = (_holdout_pairs(series, h, model)
                                             if model != "No forecast" else ([], []))
@@ -356,7 +383,9 @@ def build_outputs() -> None:
                                "relative": relative, "holdout_actual": holdout_actual,
                                "holdout_pred": holdout_pred,
                                "holdout_mape": holdout_mape,
-                               "improvement": improvement, "records": records})
+                               "improvement": improvement, "records": records,
+                               "last_observed_month": last_observed,
+                               "target_month": target})
     available_models = ("Naive", "Seasonal Naive", "SARIMA", "XGBoost", "LightGBM")
     records_by_horizon = {h: {model: {} for model in available_models}
                           for h in HORIZONS}
@@ -381,12 +410,19 @@ def build_outputs() -> None:
                             "improvement_over_seasonal_naive": row["improvement"]})
         series = prices[(prices["district"] == district) & (prices["crop"] == crop)]
         series = series.set_index("month_start")["modal_price"].sort_index().asfreq("MS")
-        target = DATA_END + pd.DateOffset(months=h)
+        target = row["target_month"]
         if model == "No forecast":
             forecast = np.nan
         else:
-            train = series.loc[:DATA_END].dropna()
-            forecast = _predict(model, train, h, target)
+            origin = target - pd.DateOffset(months=h)
+            train = series.loc[:origin].dropna()
+            try:
+                forecast = _predict(model, train, h, target)
+            except ValueError as exc:
+                if "Missing seasonal month" not in str(exc):
+                    raise
+                model = "No forecast"
+                forecast = np.nan
         relative_errors = row["relative"] if len(row["relative"]) >= MIN_SERIES_RESIDUALS else pooled[h]
         if relative_errors and model != "No forecast":
             lower80, upper80 = _interval_bounds(forecast, relative_errors, 80)
@@ -402,8 +438,9 @@ def build_outputs() -> None:
                               "upper_80": upper80, "lower_95": lower95,
                               "upper_95": upper95, "coverage_80": coverage80,
                               "coverage_95": coverage95, "model_used": model,
-                              "is_fallback": row["fallback"],
-                              "data_end_date": DATA_END.strftime("%Y-%m-01")})
+                              "is_fallback": row["fallback"] if model != "No forecast" else False,
+                              "data_end_date": DATA_END.strftime("%Y-%m-01"),
+                              "last_observed_month": row["last_observed_month"].strftime("%Y-%m-01")})
     pd.DataFrame(metric_rows).to_csv(METRICS, index=False)
     pd.DataFrame(forecast_rows).to_csv(FORECASTS, index=False)
     _model_horizon_report(records_by_horizon).to_csv(MODEL_HORIZON_METRICS, index=False)
@@ -430,12 +467,14 @@ def forecast_price(district: str, crop: str, sowing_date: date | str) -> dict[st
         return {"harvest_month": harvest_month.strftime("%Y-%m-01"), "forecast": None,
                 "lower_80": None, "upper_80": None, "lower_95": None, "upper_95": None,
                 "volatility": None, "model_used": "No forecast", "holdout_mape": None,
+                "validation_mape": None,
                 "is_fallback": True, "data_end_date": DATA_END.strftime("%Y-%m-01"),
                 "horizon_from_last_observed": horizon, "reason": reason}
     if horizon < 2 or horizon > 9:
         return {"harvest_month": harvest_month.strftime("%Y-%m-01"), "forecast": None,
                 "lower_80": None, "upper_80": None, "lower_95": None, "upper_95": None,
                 "volatility": None, "model_used": "No forecast", "holdout_mape": None,
+                "validation_mape": None,
                 "is_fallback": True, "data_end_date": DATA_END.strftime("%Y-%m-01"),
                 "horizon_from_last_observed": horizon,
                 "reason": "horizon_outside_2_to_9"}
@@ -444,20 +483,24 @@ def forecast_price(district: str, crop: str, sowing_date: date | str) -> dict[st
         return {"harvest_month": harvest_month.strftime("%Y-%m-01"), "forecast": None,
                 "lower_80": None, "upper_80": None, "lower_95": None, "upper_95": None,
                 "volatility": None, "model_used": "No forecast", "holdout_mape": None,
+                "validation_mape": None,
                 "is_fallback": True, "data_end_date": DATA_END.strftime("%Y-%m-01"),
                 "horizon_from_last_observed": horizon, "reason": "validation_insufficient"}
-    train = series.loc[:DATA_END].dropna()
+    origin = harvest_month - pd.DateOffset(months=horizon)
+    train = series.loc[:origin].dropna()
     forecast = _predict(model, train, horizon, harvest_month)
     relative = np.asarray(_relative_residuals(validation_actual, residuals))
     volatility = float(np.nanstd(relative)) if len(relative) else np.nan
     relative_errors = relative.tolist() if len(relative) >= MIN_SERIES_RESIDUALS else _pooled_relative_errors(horizon)
     lower80, upper80 = _interval_bounds(forecast, relative_errors, 80) if relative_errors else (np.nan, np.nan)
     lower95, upper95 = _interval_bounds(forecast, relative_errors, 95) if relative_errors else (np.nan, np.nan)
+    holdout_mape = _holdout_mape(series, horizon, model)
     return {"harvest_month": harvest_month.strftime("%Y-%m-01"), "forecast": float(forecast),
             "lower_80": float(lower80), "upper_80": float(upper80),
             "lower_95": float(lower95), "upper_95": float(upper95),
             "volatility": volatility, "model_used": model,
-            "holdout_mape": metrics["mape"], "is_fallback": model in ("Naive", "Seasonal Naive"),
+            "holdout_mape": holdout_mape, "validation_mape": metrics["mape"],
+            "is_fallback": model in ("Naive", "Seasonal Naive"),
             "data_end_date": DATA_END.strftime("%Y-%m-01"),
             "horizon_from_last_observed": horizon, "reason": "ok"}
 
