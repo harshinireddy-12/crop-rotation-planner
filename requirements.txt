@@ -8,3 +8,5 @@ shap
 streamlit
 joblib
 pytest
+prophet
+lightgbm
