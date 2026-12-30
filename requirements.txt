@@ -10,3 +10,5 @@ joblib
 pytest
 prophet
 lightgbm
+plotly
+reportlab
