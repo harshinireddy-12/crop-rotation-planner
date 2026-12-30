@@ -5,8 +5,9 @@ Districts: Nizamabad, Karimnagar, Warangal, Nalgonda, Mahbubnagar. 13 crops.
 ## Modules
 - src/suitability: season/soil rules and gradient-boosted yield prediction
 - src/forecasting: price forecasts, compared with simple baselines
-- src/optimizer: rotation plans and profit
+- src/optimizer: advisory response contract; optimization backend is not merged
 - src/xai: SHAP explanations
+- evaluation: leakage-aware suitability/price benchmarks and simulated backtest reports
 
 ## Setup (Windows)
     python -m venv .venv
@@ -17,6 +18,11 @@ Districts: Nizamabad, Karimnagar, Warangal, Nalgonda, Mahbubnagar. 13 crops.
 - Keep original downloads unchanged in data/raw.
 - Never fill missing values with made-up data.
 - Record the source link, year and units for each file.
+- Run `python -m evaluation.run_suitability_bench`, `python -m evaluation.run_forecast_bench`,
+  `python -m evaluation.run_profit_backtest`, `python -m evaluation.run_ablations`, then
+  `python -m evaluation.report_builder` to generate evaluation outputs.
+- Evaluation reports are simulated only. Missing cultivation costs are marked
+  `uncovered_no_public_download`; they are never treated as zero.
 
 ## Monthly price source
 - `data/raw/prices_monthly.csv` is the unchanged source copy.
