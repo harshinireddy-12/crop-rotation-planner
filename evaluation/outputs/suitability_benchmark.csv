@@ -1,0 +1,5 @@
+model,target,target_caveat,n_samples,n_classes,cv,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,f1_weighted_mean,f1_weighted_std
+LightGBMClassifier,rule_engine_status_proxy,Proxy labels from src.suitability.rules; no independently observed suitability labels are present in the workspace.,1820,2,"5-fold StratifiedKFold(shuffle=True, random_state=42)",1.0,0.0,1.0,0.0,1.0,0.0
+RandomForestClassifier,rule_engine_status_proxy,Proxy labels from src.suitability.rules; no independently observed suitability labels are present in the workspace.,1820,2,"5-fold StratifiedKFold(shuffle=True, random_state=42)",1.0,0.0,1.0,0.0,1.0,0.0
+DecisionTreeClassifier,rule_engine_status_proxy,Proxy labels from src.suitability.rules; no independently observed suitability labels are present in the workspace.,1820,2,"5-fold StratifiedKFold(shuffle=True, random_state=42)",1.0,0.0,1.0,0.0,1.0,0.0
+LogisticRegression,rule_engine_status_proxy,Proxy labels from src.suitability.rules; no independently observed suitability labels are present in the workspace.,1820,2,"5-fold StratifiedKFold(shuffle=True, random_state=42)",1.0,0.0,1.0,0.0,1.0,0.0

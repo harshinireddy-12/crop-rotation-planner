@@ -1,0 +1,430 @@
+district,crop,target_month,horizon,model,phase,error_type,detail
+Karimnagar,Cotton,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Karimnagar,Cotton,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Karimnagar,Cotton,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Karimnagar,Cotton,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Karimnagar,Green Gram,2024-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2024-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,3,project_primary,evaluation,ImportError,Project-selected model Seasonal Naive is unavailable.
+Karimnagar,Green Gram,2024-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2024-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2024-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Green Gram,2024-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Karimnagar,Green Gram,2024-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Karimnagar,Green Gram,2025-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Green Gram,2024-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Karimnagar,Green Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Karimnagar,Maize,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Karimnagar,Maize,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Karimnagar,Maize,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Karimnagar,Maize,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Karimnagar,Paddy,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Karimnagar,Paddy,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Karimnagar,Paddy,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Karimnagar,Paddy,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Karimnagar,Red Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Karimnagar,Red Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Karimnagar,Red Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Karimnagar,Red Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Karimnagar,Sesame,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Karimnagar,Sesame,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2024-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Karimnagar,Sesame,2025-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Black Gram,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Mahbubnagar,Black Gram,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Black Gram,2024-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2025-10-01,3,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Mahbubnagar,Black Gram,2025-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Black Gram,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Mahbubnagar,Black Gram,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Black Gram,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Mahbubnagar,Black Gram,2025-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Black Gram,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Mahbubnagar,Black Gram,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,7,Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,7,Seasonal Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,7,SARIMA,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,7,project_primary,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2025-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,8,Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,8,Seasonal Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,8,SARIMA,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,8,project_primary,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2025-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Black Gram,2024-10-01,9,Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,9,Seasonal Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,9,SARIMA,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2024-10-01,9,project_primary,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Mahbubnagar,Black Gram,2025-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Chickpea,2024-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Chickpea,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Chilli,2024-10-01,2,Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,2,Seasonal Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,2,SARIMA,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,2,project_primary,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,3,Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,3,Seasonal Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,3,SARIMA,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,3,project_primary,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,4,Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,4,Seasonal Naive,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,4,SARIMA,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,4,project_primary,evaluation,InsufficientHistory,Only 10 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,5,Naive,evaluation,InsufficientHistory,Only 9 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,5,Seasonal Naive,evaluation,InsufficientHistory,Only 9 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,5,SARIMA,evaluation,InsufficientHistory,Only 9 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,5,project_primary,evaluation,InsufficientHistory,Only 9 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,6,Naive,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,6,Seasonal Naive,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,6,SARIMA,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,6,project_primary,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,7,Naive,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,7,Seasonal Naive,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,7,SARIMA,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,7,project_primary,evaluation,InsufficientHistory,Only 8 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,8,Naive,evaluation,InsufficientHistory,Only 7 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,8,Seasonal Naive,evaluation,InsufficientHistory,Only 7 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,8,SARIMA,evaluation,InsufficientHistory,Only 7 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,8,project_primary,evaluation,InsufficientHistory,Only 7 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,9,Naive,evaluation,InsufficientHistory,Only 6 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,9,Seasonal Naive,evaluation,InsufficientHistory,Only 6 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,9,SARIMA,evaluation,InsufficientHistory,Only 6 observed history rows before cutoff.
+Mahbubnagar,Chilli,2024-10-01,9,project_primary,evaluation,InsufficientHistory,Only 6 observed history rows before cutoff.
+Mahbubnagar,Cotton,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Cotton,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Cotton,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Cotton,2024-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Cotton,2024-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Green Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Green Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Green Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Green Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Groundnut,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Groundnut,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Groundnut,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Groundnut,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Jowar,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Mahbubnagar,Jowar,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Jowar,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Jowar,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Jowar,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Maize,2024-10-01,4,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Mahbubnagar,Maize,2025-10-01,4,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Mahbubnagar,Maize,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Maize,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Maize,2025-10-01,7,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Mahbubnagar,Maize,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Maize,2025-10-01,8,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Mahbubnagar,Maize,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Paddy,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Paddy,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Paddy,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Paddy,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Mahbubnagar,Red Gram,2024-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Mahbubnagar,Red Gram,2024-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Mahbubnagar,Red Gram,2024-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Mahbubnagar,Red Gram,2024-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Mahbubnagar,Red Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Cotton,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2025-10-01,3,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Cotton,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Cotton,2025-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Cotton,2025-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Cotton,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Cotton,2025-10-01,9,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Green Gram,2024-10-01,4,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Nalgonda,Green Gram,2025-10-01,4,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Nalgonda,Green Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Green Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Green Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Green Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Groundnut,2024-10-01,5,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Nalgonda,Groundnut,2025-10-01,5,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Nalgonda,Groundnut,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Groundnut,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Groundnut,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Groundnut,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Jowar,2024-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,3,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2024-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2023-10-01
+Nalgonda,Jowar,2024-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Jowar,2025-10-01,9,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Jowar,2025-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nalgonda,Maize,2024-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nalgonda,Maize,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Maize,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Maize,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Maize,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Paddy,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Paddy,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Paddy,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Paddy,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nalgonda,Red Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nalgonda,Red Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nalgonda,Red Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nalgonda,Red Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nizamabad,Maize,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nizamabad,Maize,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nizamabad,Maize,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nizamabad,Maize,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nizamabad,Paddy,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nizamabad,Paddy,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nizamabad,Paddy,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nizamabad,Paddy,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Nizamabad,Soybean,2024-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Soybean,2024-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Nizamabad,Turmeric,2024-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nizamabad,Turmeric,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nizamabad,Turmeric,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nizamabad,Turmeric,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Nizamabad,Turmeric,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Nizamabad,Turmeric,2025-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Nizamabad,Turmeric,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Nizamabad,Turmeric,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Black Gram,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Black Gram,2024-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Black Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Black Gram,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Black Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Black Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Black Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Chickpea,2025-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,3,project_primary,evaluation,ImportError,Project-selected model Seasonal Naive is unavailable.
+Warangal,Chickpea,2025-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Chickpea,2025-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Chickpea,2025-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Chickpea,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Chickpea,2025-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Chickpea,2025-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Chickpea,2025-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Chickpea,2025-10-01,9,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Chickpea,2025-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Chilli,2024-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Chilli,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Chilli,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Chilli,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Chilli,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Cotton,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Cotton,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Cotton,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Cotton,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Green Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Green Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Green Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Green Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Groundnut,2024-10-01,2,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Warangal,Groundnut,2025-10-01,2,project_primary,evaluation,ImportError,Project-selected model XGBoost is unavailable.
+Warangal,Groundnut,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Groundnut,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Groundnut,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Groundnut,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Jowar,2024-10-01,2,Naive,evaluation,InsufficientHistory,Only 16 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,2,Seasonal Naive,evaluation,InsufficientHistory,Only 16 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,2,SARIMA,evaluation,InsufficientHistory,Only 16 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,2,project_primary,evaluation,InsufficientHistory,Only 16 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Jowar,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Jowar,2024-10-01,3,Naive,evaluation,InsufficientHistory,Only 15 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,3,Seasonal Naive,evaluation,InsufficientHistory,Only 15 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,3,SARIMA,evaluation,InsufficientHistory,Only 15 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,3,project_primary,evaluation,InsufficientHistory,Only 15 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,3,Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,3,Seasonal Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,3,SARIMA,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,3,project_primary,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,4,Naive,evaluation,InsufficientHistory,Only 14 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,4,Seasonal Naive,evaluation,InsufficientHistory,Only 14 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,4,SARIMA,evaluation,InsufficientHistory,Only 14 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,4,project_primary,evaluation,InsufficientHistory,Only 14 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,4,Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,4,Seasonal Naive,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,4,SARIMA,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,4,project_primary,evaluation,InsufficientHistory,Only 23 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,5,Naive,evaluation,InsufficientHistory,Only 13 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,5,Seasonal Naive,evaluation,InsufficientHistory,Only 13 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,5,SARIMA,evaluation,InsufficientHistory,Only 13 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,5,project_primary,evaluation,InsufficientHistory,Only 13 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,5,Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,5,Seasonal Naive,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,5,SARIMA,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,5,project_primary,evaluation,InsufficientHistory,Only 22 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,6,Naive,evaluation,InsufficientHistory,Only 12 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,6,Seasonal Naive,evaluation,InsufficientHistory,Only 12 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,6,SARIMA,evaluation,InsufficientHistory,Only 12 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,6,project_primary,evaluation,InsufficientHistory,Only 12 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,6,Naive,evaluation,InsufficientHistory,Only 21 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,6,Seasonal Naive,evaluation,InsufficientHistory,Only 21 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,6,SARIMA,evaluation,InsufficientHistory,Only 21 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,6,project_primary,evaluation,InsufficientHistory,Only 21 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,7,Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,7,Seasonal Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,7,SARIMA,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,7,project_primary,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,7,Naive,evaluation,InsufficientHistory,Only 20 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,7,Seasonal Naive,evaluation,InsufficientHistory,Only 20 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,7,SARIMA,evaluation,InsufficientHistory,Only 20 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,7,project_primary,evaluation,InsufficientHistory,Only 20 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,8,Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,8,Seasonal Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,8,SARIMA,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,8,project_primary,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,8,Naive,evaluation,InsufficientHistory,Only 19 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,8,Seasonal Naive,evaluation,InsufficientHistory,Only 19 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,8,SARIMA,evaluation,InsufficientHistory,Only 19 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,8,project_primary,evaluation,InsufficientHistory,Only 19 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,9,Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,9,Seasonal Naive,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,9,SARIMA,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2024-10-01,9,project_primary,evaluation,InsufficientHistory,Only 11 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,9,Naive,evaluation,InsufficientHistory,Only 18 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,9,Seasonal Naive,evaluation,InsufficientHistory,Only 18 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,9,SARIMA,evaluation,InsufficientHistory,Only 18 observed history rows before cutoff.
+Warangal,Jowar,2025-10-01,9,project_primary,evaluation,InsufficientHistory,Only 18 observed history rows before cutoff.
+Warangal,Maize,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Maize,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Maize,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Maize,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Paddy,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Paddy,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Paddy,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Paddy,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Red Gram,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Red Gram,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Red Gram,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Red Gram,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Sesame,2024-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Sesame,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Sesame,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Sesame,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Sesame,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
+Warangal,Soybean,2025-10-01,2,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,2,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,2,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,3,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,3,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,3,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,4,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,4,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,4,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,5,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,5,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,5,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,6,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,6,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,6,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,7,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,7,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,7,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,8,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,8,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,8,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Soybean,2025-10-01,9,Seasonal Naive,evaluation,ValueError,Missing seasonal month: 2024-10-01
+Warangal,Soybean,2025-10-01,9,SARIMA,evaluation,RuntimeError,Maximum Likelihood optimization failed to converge. Check mle_retvals
+Warangal,Soybean,2025-10-01,9,project_primary,evaluation,NoProjectForecast,The project metrics have no selected forecast for this series and horizon.
+Warangal,Turmeric,2024-10-01,6,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-05-01, after cutoff 2024-04-01."
+Warangal,Turmeric,2024-10-01,7,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-06-01, after cutoff 2024-03-01."
+Warangal,Turmeric,2024-10-01,8,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-07-01, after cutoff 2024-02-01."
+Warangal,Turmeric,2024-10-01,9,project_primary,evaluation,SelectionWouldLeakFuture,"Project selection validation extends to 2024-08-01, after cutoff 2024-01-01."
